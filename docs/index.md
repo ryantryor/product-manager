@@ -38,4 +38,8 @@ features:
     title: AI 伦理与治理
     details: 负责任 AI 原则、EU AI Act 合规、NIST 风险框架、评估体系与红队测试。
     link: /ethics/overview
+  - icon: 🗺️
+    title: 100 个产品设计框架
+    details: 从设计思维到 Wardley 地图，覆盖用户洞察 / 问题定义 / 创意 / 验证 / 执行 / 增长 / 系统七大类，每个框架附 AI Native 视角批注。
+    link: /frameworks/overview
 ---
